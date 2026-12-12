@@ -1,0 +1,7 @@
+{
+  "package": "@opengsd/gsd-graph",
+  "version": "0.4.0",
+  "integrity": "sha512-l5O+1qLpqCqSnjoypuSrWo2tuzrB3m82ALDEiYEu07Oy+R0wCgzCy1r24tBceY1IOumYdBjo5Ab21417QSlN3w==",
+  "releaseTag": "v0.4.0",
+  "releaseCommit": "6997cc18a42bd4f481165de1a64fbbb7497f39eb"
+}

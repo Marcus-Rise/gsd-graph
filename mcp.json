@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "gsd-graph": {
+      "type": "stdio",
+      "command": "gsd-graph-mcp",
+      "args": ["--dir", ".gsd-graph"],
+      "extensions": {"com.openai": {"required": true}}
+    }
+  }
+}

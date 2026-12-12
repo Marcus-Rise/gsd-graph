@@ -1,0 +1,9 @@
+{
+  "name": "@marcus-rise/gsd-graph",
+  "private": true,
+  "version": "0.4.0",
+  "license": "MIT",
+  "dependencies": {
+    "@opengsd/gsd-graph": "0.4.0"
+  }
+}
